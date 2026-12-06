@@ -46,7 +46,7 @@ I build web apps and AI tools end to end, from the database and API to the inter
 <td width="50%" valign="top">
 
 ### [RapidRoutines](https://github.com/benjivolt/rapidroutines)
-<a href="https://rapidroutines.org"><img src="assets/rapidroutines.jpg" width="100%" alt="RapidRoutines home page"/></a>
+<a href="https://rapidroutines.org"><img src="assets/rapidroutines.jpg" width="100%" alt="RapidRoutines home page: a 3D figure squats while the page counts the rep and reads the knee angle"/></a>
 
 **Free calisthenics training platform with 300+ users.** Exercise library, skill-progression tree, a Gemini coaching chatbot grounded in a MongoDB knowledge base, and RepBot, which counts reps from your webcam with MediaPipe pose landmarks. Featured in Newton Beacon and Fig City News.
 
