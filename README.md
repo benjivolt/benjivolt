@@ -48,11 +48,11 @@ I build web apps and AI tools end to end, from the database and API to the inter
 ### [RapidRoutines](https://github.com/benjivolt/rapidroutines)
 <a href="https://rapidroutines.org"><img src="assets/rapidroutines.jpg" width="100%" alt="RapidRoutines home page: a 3D figure squats while the page counts the rep and reads the knee angle"/></a>
 
-**Free calisthenics training platform with 300+ users.** Exercise library, skill-progression tree, a Gemini coaching chatbot grounded in a MongoDB knowledge base, and RepBot, which counts reps from your webcam with MediaPipe pose landmarks. Featured in Newton Beacon and Fig City News.
+**Free camera coach for bodyweight training, with 300+ users.** RepBot counts and scores reps for 30 exercises, HoldBot times 9 skill holds and stops the clock when your position breaks, and Mobility Scan runs 6 joint tests. After each set the coach finds the rep where form broke and sets your next target. MediaPipe pose tracking runs in the browser, so video never leaves the device, and the homepage demo is a live Three.js figure. Featured in Newton Beacon and Fig City News.
 
 [Live site](https://rapidroutines.org) · [Code](https://github.com/benjivolt/rapidroutines)
 
-`MongoDB` `Express` `React` `Node.js` `MediaPipe` `Gemini API`
+`React` `Three.js` `MediaPipe` `Node.js` `Express` `MongoDB` `Gemini API`
 
 </td>
 </tr>
