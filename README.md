@@ -78,14 +78,14 @@ flowchart LR
 </td>
 <td width="50%" valign="top">
 
-### [bgcalisthenics.com](https://github.com/benjivolt/website)
-<a href="https://www.bgcalisthenics.com/"><img src="assets/bgcalisthenics.jpg" width="100%" alt="BG Calisthenics landing page"/></a>
+### [Static Hold Study](https://github.com/benjivolt/static-hold-study)
+<a href="https://github.com/benjivolt/static-hold-study"><img src="assets/static-hold-study.jpg" width="100%" alt="How steady is a handstand? Scored from 0 to 100 with one phone video"/></a>
 
-**Landing site for my calisthenics brand** (350K+ followers, $75K+ revenue, 100K+ e-book downloads).
+**Can one phone video measure how good a handstand is?** My own research study. It tracks the body with MediaPipe and scores a hold from 0 to 100 using sway, form and fatigue. On yoga videos of another person, correct holds scored higher on average in all 6 poses (AUC 0.77, 41 clips).
 
-[Live site](https://www.bgcalisthenics.com/) · [Code](https://github.com/benjivolt/website)
+[Read the paper](https://github.com/benjivolt/static-hold-study/blob/main/paper/main.pdf) · [Code](https://github.com/benjivolt/static-hold-study)
 
-`React` `Vite` `Tailwind CSS`
+`Python` `MediaPipe` `OpenCV` `NumPy` `pandas` `SciPy`
 
 </td>
 </tr>
