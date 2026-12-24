@@ -6,8 +6,8 @@
 
 <p>
   <a href="https://rapidroutines.org"><img src="https://img.shields.io/badge/RapidRoutines-rapidroutines.org-1f6f9f?style=for-the-badge" alt="rapidroutines.org"/></a>
-  <a href="https://resilinet-gztw.onrender.com/"><img src="https://img.shields.io/badge/ResiliNet-live%20demo-e5484d?style=for-the-badge" alt="ResiliNet live demo"/></a>
-  <a href="https://www.bgcalisthenics.com/"><img src="https://img.shields.io/badge/BG%20Calisthenics-website-1e4d3a?style=for-the-badge" alt="bgcalisthenics.com"/></a>
+  <a href="https://resilinet-gztw.onrender.com/"><img src="https://img.shields.io/badge/ResiliNet-live%20demo-2c5364?style=for-the-badge" alt="ResiliNet live demo"/></a>
+  <a href="https://www.bgcalisthenics.com/"><img src="https://img.shields.io/badge/BG%20Calisthenics-website-203a43?style=for-the-badge" alt="bgcalisthenics.com"/></a>
 </p>
 
 </div>
@@ -78,14 +78,14 @@ flowchart LR
 </td>
 <td width="50%" valign="top">
 
-### [Static Hold Study](https://github.com/benjivolt/static-hold-study)
-<a href="https://github.com/benjivolt/static-hold-study"><img src="assets/static-hold-study.jpg" width="100%" alt="How steady is a handstand? Scored from 0 to 100 with one phone video"/></a>
+### [Inverted Balance](https://github.com/benjivolt/inverted-balance)
+<a href="https://github.com/benjivolt/inverted-balance"><img src="assets/inverted-balance.jpg" width="100%" alt="Inverted Balance: seven moments of a handstand spread out in time, with the tracked hands, shoulders, hips and center of mass"/></a>
 
-**Can one phone video measure how good a handstand is?** My own research study. It tracks the body with MediaPipe and scores a hold from 0 to 100 using sway, form and fatigue. On yoga videos of another person, correct holds scored higher on average in all 6 poses (AUC 0.77, 41 clips).
+**Is a handstand really one stiff piece?** My own research paper. It splits the sway of a handstand between the hands and the shoulders with one phone video, and compares each hold with 500 made up stiff bodies. My shoulders kept moving by 1 to 2 degrees, and in most holds the trunk did not go along with the arms.
 
-[Read the paper](https://github.com/benjivolt/static-hold-study/blob/main/paper/main.pdf) · [Code](https://github.com/benjivolt/static-hold-study)
+[Read the paper](https://github.com/benjivolt/inverted-balance/blob/main/paper/main.pdf) · [Code](https://github.com/benjivolt/inverted-balance)
 
-`Python` `MediaPipe` `OpenCV` `NumPy` `pandas` `SciPy`
+`Python` `MediaPipe` `OpenCV` `NumPy` `SciPy` `PyVista`
 
 </td>
 </tr>
