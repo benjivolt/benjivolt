@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://rapidroutines.org"><img src="https://img.shields.io/badge/RapidRoutines-rapidroutines.org-1f6f9f?style=for-the-badge" alt="rapidroutines.org"/></a>
-  <a href="https://resilinet-gztw.onrender.com/"><img src="https://img.shields.io/badge/ResiliNet-live%20demo-2c5364?style=for-the-badge" alt="ResiliNet live demo"/></a>
+  <a href="https://github.com/benjivolt/inverted-balance"><img src="https://img.shields.io/badge/Inverted%20Balance-research%20paper-2c5364?style=for-the-badge" alt="Inverted Balance research paper"/></a>
   <a href="https://www.bgcalisthenics.com/"><img src="https://img.shields.io/badge/BG%20Calisthenics-website-203a43?style=for-the-badge" alt="bgcalisthenics.com"/></a>
 </p>
 
@@ -38,7 +38,7 @@ I build web apps and AI tools end to end, from the database and API to the inter
 
 **When one hospital fills up, who loses access to care?** Outbreak-surge simulator for 230 Boston census tracts and 9 hospitals, built at the BU Spark! DS+X Hackathon 2026. I built the weekly SEIR bed-need pipeline, distance-weighted hospital allocation with overflow rerouting, and the closure and bed-cut scenarios.
 
-[▶ Live demo](https://resilinet-gztw.onrender.com/) · [Demo video](https://youtu.be/zNkBcC58YjI) · [Code](https://github.com/benjivolt/resilinet)
+[Code](https://github.com/benjivolt/resilinet)
 
 `Python` `NumPy` `SciPy` `FastAPI` `SvelteKit` `Docker`
 
